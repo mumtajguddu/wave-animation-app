@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wave-animation-app/static/css/main.a7a37302.css",
+    "main.js": "/wave-animation-app/static/js/main.82e8ad2c.js",
+    "index.html": "/wave-animation-app/index.html",
+    "main.a7a37302.css.map": "/wave-animation-app/static/css/main.a7a37302.css.map",
+    "main.82e8ad2c.js.map": "/wave-animation-app/static/js/main.82e8ad2c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7a37302.css",
+    "static/js/main.82e8ad2c.js"
+  ]
+}
